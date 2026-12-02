@@ -102,7 +102,7 @@ origin = GitHub 저장소 주소의 "별명"
 ```bash
 # origin이 뭔지 확인
 git remote -v
-# 출력: origin  https://github.com/kang-seong-jun/ksj-folio.git
+# 출력: origin  https://github.com/dr-jun/KSJ-portfolio.git
 ```
 
 ### 로컬 브랜치 vs 원격 브랜치
